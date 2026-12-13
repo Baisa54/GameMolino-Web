@@ -4,6 +4,8 @@
 
 Interfaz web interactiva en **React + TypeScript + Vite + Tailwind CSS** para jugar **El Molino (*Nine Men's Morris*)** desde el navegador, conectada mediante **REST + Server-Sent Events (SSE)** al backend Java en [**`Baisa54/GameMolino`**](https://github.com/Baisa54/GameMolino).
 
+- **Sitio web (GitHub Pages):** https://baisa54.github.io/GameMolino-Web/
+
 ---
 
 ## Características
@@ -11,7 +13,7 @@ Interfaz web interactiva en **React + TypeScript + Vite + Tailwind CSS** para ju
 - **Tablero SVG interactivo:** 24 casillas con las **4 líneas diagonales** visibles, resaltado dorado de molinos activos, selección en azul y destinos adyacentes libres en verde.
 - **Modo Solitario vs IA:** enfrentate al **Bot Fácil** o **Bot Intermedio** (`Strategy` en el backend Java).
 - **Multijugador en vivo (PvP):** creá una sala, compartí el código o enlace directo (`?sala=CODIGO`) y jugá en tiempo real vía **SSE**.
-- **100% compatible con hosting gratuito:** preparado tanto para **GitHub Pages** (workflow incluido) como para **Vercel / Netlify** (`vercel.json`).
+- **Despliegue automático gratuito:** compilado y publicado directamente con **GitHub Actions + GitHub Pages**.
 
 ---
 
@@ -34,16 +36,10 @@ npm run build
 
 ---
 
-## Despliegue gratuito
+## Configuración en GitHub Pages
 
-### Opción A — Vercel / Netlify
-1. Importar este repositorio desde Vercel o Netlify.
-2. Configurar variable de entorno `VITE_API_URL` apuntando a la URL pública de tu backend en Render (sin barra final).
-
-### Opción B — GitHub Pages (incluido)
-1. En **Settings → Pages**, elegir **Source: GitHub Actions**.
-2. En **Settings → Secrets and variables → Actions → Variables**, crear `VITE_API_URL` con la URL pública del backend en Render.
-3. Cada push a `main` compila y publica automáticamente en `https://baisa54.github.io/GameMolino-Web/`.
+1. En **Settings → Secrets and variables → Actions → Variables**, definí `VITE_API_URL` con la URL pública del backend en Render (sin barra final).
+2. Cada push a `main` ejecuta `.github/workflows/deploy-pages.yml` y actualiza automáticamente `https://baisa54.github.io/GameMolino-Web/`.
 
 ---
 
