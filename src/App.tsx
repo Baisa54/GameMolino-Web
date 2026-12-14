@@ -231,9 +231,11 @@ export function App() {
       <header className="border-b border-[#1E293B] bg-[#0F172A]/90 backdrop-blur sticky top-0 z-30">
         <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-sky-500 to-indigo-600 flex items-center justify-center font-black text-white text-sm">
-              M
-            </div>
+            <img
+              src={`${import.meta.env.BASE_URL}logo.png`}
+              alt="El Molino"
+              className="w-9 h-9 rounded-lg object-cover shadow-md shadow-sky-500/20"
+            />
             <div>
               <h1 className="font-extrabold tracking-tight text-white leading-none">EL MOLINO</h1>
               <span className="text-[11px] text-slate-400">Nine Men&apos;s Morris · Web + Java API</span>

@@ -1,7 +1,13 @@
-# El Molino — Frontend Web (`GameMolino-Web`)
+<p align="center">
+  <img src="public/logo.png" alt="Logo de El Molino (GameMolino)" width="150" />
+</p>
 
-[![Jugar Online](https://img.shields.io/badge/Jugar%20Online-GitHub%20Pages-059669?logo=githubpages&logoColor=white)](https://baisa54.github.io/GameMolino-Web/)
-[![Deploy Pages](https://github.com/Baisa54/GameMolino-Web/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Baisa54/GameMolino-Web/actions/workflows/deploy-pages.yml)
+<h1 align="center">El Molino — Frontend Web (<code>GameMolino-Web</code>)</h1>
+
+<p align="center">
+  <a href="https://baisa54.github.io/GameMolino-Web/"><img src="https://img.shields.io/badge/Jugar%20Online-GitHub%20Pages-059669?logo=githubpages&logoColor=white" alt="Jugar Online" /></a>
+  <a href="https://github.com/Baisa54/GameMolino-Web/actions/workflows/deploy-pages.yml"><img src="https://github.com/Baisa54/GameMolino-Web/actions/workflows/deploy-pages.yml/badge.svg" alt="Deploy Pages" /></a>
+</p>
 
 Interfaz web interactiva en **React + TypeScript + Vite + Tailwind CSS** para jugar **El Molino (*Nine Men's Morris*)** desde el navegador, conectada mediante **REST + Server-Sent Events (SSE)** al backend Java en [**`Baisa54/GameMolino`**](https://github.com/Baisa54/GameMolino).
 
