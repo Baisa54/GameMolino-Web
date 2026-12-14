@@ -1,10 +1,15 @@
 # El Molino — Frontend Web (`GameMolino-Web`)
 
+[![Jugar Online](https://img.shields.io/badge/Jugar%20Online-GitHub%20Pages-059669?logo=githubpages&logoColor=white)](https://baisa54.github.io/GameMolino-Web/)
 [![Deploy Pages](https://github.com/Baisa54/GameMolino-Web/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Baisa54/GameMolino-Web/actions/workflows/deploy-pages.yml)
 
 Interfaz web interactiva en **React + TypeScript + Vite + Tailwind CSS** para jugar **El Molino (*Nine Men's Morris*)** desde el navegador, conectada mediante **REST + Server-Sent Events (SSE)** al backend Java en [**`Baisa54/GameMolino`**](https://github.com/Baisa54/GameMolino).
 
-- **Sitio web (GitHub Pages):** https://baisa54.github.io/GameMolino-Web/
+- **Sitio web en vivo:** https://baisa54.github.io/GameMolino-Web/
+- **Backend API (Render):** https://game-molino-api.onrender.com/api/health
+
+> [!NOTE]
+> El backend corre en el plan gratuito de Render; tras 15 minutos sin actividad entra en reposo y la primera petición puede demorar entre 30 y 50 segundos en responder mientras despierta.
 
 ---
 
@@ -38,7 +43,7 @@ npm run build
 
 ## Configuración en GitHub Pages
 
-1. En **Settings → Secrets and variables → Actions → Variables**, definí `VITE_API_URL` con la URL pública del backend en Render (sin barra final).
+1. En **Settings → Secrets and variables → Actions → Variables**, `VITE_API_URL` apunta a `https://game-molino-api.onrender.com`.
 2. Cada push a `main` ejecuta `.github/workflows/deploy-pages.yml` y actualiza automáticamente `https://baisa54.github.io/GameMolino-Web/`.
 
 ---
